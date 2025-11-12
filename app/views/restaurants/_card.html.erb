@@ -1,0 +1,12 @@
+<div class="card-trip">
+  <div class="card-trip-infos">
+    <div>
+      <h2><%= link_to restaurant.name, restaurant_path(restaurant) %></h2>
+      <p><%= restaurant.address %></p>
+      <p><%= restaurant.phone_number %></p>
+    </div>
+    <div class="card-trip-category">
+      <span class="badge bg-secondary"><%= restaurant.category.capitalize %></span>
+    </div>
+  </div>
+</div>
